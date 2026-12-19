@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paras Mani Choudhary | 4x World Record Holder Musician & Music Teacher</title>
+<meta name="description" content="Paras Mani Choudhary – 4 times world record holder in Sitar, Violin, Singing and Guitar. Learn vocal and instrumental music, offline and online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ====== EDIT YOUR CONTACT DETAILS IN THE <script> AT THE BOTTOM ====== */
+:root{
+  --maroon:#4a0d1c;
+  --maroon-2:#2d0711;
+  --gold:#e8b04a;
+  --gold-2:#f6d98b;
+  --saffron:#ff8a3d;
+  --cream:#fff7ea;
+  --ink:#2a1a1f;
+  --muted:#7a6a6e;
+  --radius:18px;
+  --shadow:0 12px 40px rgba(45,7,17,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
+.container{width:min(1140px,92%);margin:auto}
+section{padding:90px 0}
+.eyebrow{display:inline-block;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;color:var(--saffron);font-weight:600;margin-bottom:10px}
+.section-title{font-size:clamp(1.9rem,4vw,2.9rem);color:var(--maroon);margin-bottom:14px}
+.section-sub{color:var(--muted);max-width:640px}
+.center{text-align:center}.center .section-sub{margin:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:50px;font-weight:600;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--saffron));color:var(--maroon-2);box-shadow:0 8px 24px rgba(255,138,61,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(255,138,61,.5)}
+.btn-ghost{border-color:var(--gold);color:var(--gold-2)}
+.btn-ghost:hover{background:var(--gold);color:var(--maroon-2)}
+
+/* NAV */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+header.scrolled{background:rgba(45,7,17,.96);backdrop-filter:blur(8px);box-shadow:0 4px 24px rgba(0,0,0,.25)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-family:'Playfair Display',serif;font-weight:700;font-size:1.25rem;color:var(--gold-2);display:flex;align-items:center;gap:10px}
+.logo span.note{font-size:1.5rem}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{color:#f3e4cc;font-size:.9rem;font-weight:500;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--gold);transition:.3s}
+.nav ul a:hover::after{width:100%}
+.nav .btn{padding:10px 22px;font-size:.85rem}
+.burger{display:none;background:none;border:0;color:var(--gold-2);font-size:1.8rem;cursor:pointer}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;color:#fff;padding:130px 0 80px;
+  background:
+   radial-gradient(circle at 80% 20%,rgba(255,138,61,.28),transparent 45%),
+   radial-gradient(circle at 10% 90%,rgba(232,176,74,.18),transparent 40%),
+   linear-gradient(160deg,var(--maroon-2),var(--maroon) 60%,#6b1530);
+  overflow:hidden}
+.hero::before{content:"♪ ♫ ♬ ♩ ♪ ♫ ♬ ♩ ♪ ♫";position:absolute;inset:0;font-size:5rem;color:rgba(246,217,139,.05);word-spacing:3rem;line-height:2.3;pointer-events:none;transform:rotate(-8deg) scale(1.3)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(232,176,74,.14);border:1px solid rgba(232,176,74,.5);color:var(--gold-2);padding:8px 18px;border-radius:50px;font-size:.82rem;font-weight:500;margin-bottom:22px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;margin-bottom:12px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--gold-2),var(--saffron));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.1rem;color:#f0dcc3;max-width:540px;margin-bottom:32px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-card{position:relative;display:flex;justify-content:center}
+.disc{width:min(360px,80vw);aspect-ratio:1;border-radius:50%;position:relative;
+  background:conic-gradient(from 0deg,var(--gold),var(--saffron),var(--maroon),var(--gold));
+  display:grid;place-items:center;box-shadow:0 0 80px rgba(255,138,61,.35);animation:spin 28s linear infinite}
+.disc::before{content:"";position:absolute;inset:14px;border-radius:50%;background:radial-gradient(circle,var(--maroon) 0 34%,var(--maroon-2) 35% 100%);border:2px dashed rgba(246,217,139,.4)}
+.disc .inner{position:relative;z-index:2;text-align:center;animation:spin 28s linear infinite reverse}
+.inner .big{font-family:'Playfair Display',serif;font-size:5.5rem;font-weight:800;color:var(--gold-2);line-height:1}
+.inner small{display:block;color:#f0dcc3;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float-note{position:absolute;font-size:2rem;color:var(--gold);animation:float 4s ease-in-out infinite}
+.float-note:nth-child(2){top:8%;left:6%}.float-note:nth-child(3){bottom:12%;right:2%;animation-delay:1.2s}.float-note:nth-child(4){top:50%;right:-2%;animation-delay:2.2s}
+@keyframes float{50%{transform:translateY(-16px)}}
+
+/* RECORDS */
+.records{background:var(--cream)}
+.rec-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+.rec{background:#fff;border-radius:var(--radius);padding:34px 24px;text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:.3s;border-top:5px solid var(--gold)}
+.rec:hover{transform:translateY(-8px)}
+.rec .ico{font-size:2.6rem;margin-bottom:6px}
+.rec .num{font-family:'Playfair Display',serif;font-size:3.4rem;font-weight:800;color:var(--maroon);line-height:1}
+.rec .num small{font-size:1rem;color:var(--saffron);font-weight:600;margin-left:4px}
+.rec h3{margin:10px 0 4px;font-size:1.35rem;color:var(--maroon)}
+.rec .yr{display:inline-block;background:var(--maroon);color:var(--gold-2);padding:3px 16px;border-radius:50px;font-size:.8rem;margin-top:8px}
+.rec p{color:var(--muted);font-size:.9rem}
+
+/* ABOUT */
+.about{background:linear-gradient(180deg,#fff,var(--cream))}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about-visual{aspect-ratio:1;border-radius:var(--radius);background:linear-gradient(145deg,var(--maroon),#7a1b36);display:grid;place-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.about-visual::after{content:"";position:absolute;inset:18px;border:2px solid rgba(232,176,74,.45);border-radius:calc(var(--radius) - 8px)}
+.about-visual .emoji{font-size:7rem;filter:drop-shadow(0 8px 18px rgba(0,0,0,.4))}
+.about-visual .cap{position:absolute;bottom:34px;left:0;right:0;text-align:center;color:var(--gold-2);font-family:'Playfair Display',serif;font-size:1.2rem}
+.about p{margin-bottom:16px;color:#4b3a3f}
+.checks{list-style:none;margin-top:18px;display:grid;gap:10px}
+.checks li::before{content:"✦";color:var(--saffron);margin-right:10px}
+
+/* MUSIC */
+.music{background:var(--maroon-2);color:#fff;position:relative}
+.music .section-title{color:var(--gold-2)}.music .section-sub{color:#e6d2b8}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:50px}
+.panel{background:rgba(255,255,255,.05);border:1px solid rgba(232,176,74,.25);border-radius:var(--radius);padding:34px}
+.panel h3{color:var(--gold-2);font-size:1.6rem;margin-bottom:6px}
+.panel > p{color:#e6d2b8;font-size:.92rem;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:9px 18px;border-radius:50px;background:rgba(232,176,74,.12);border:1px solid rgba(232,176,74,.4);color:var(--gold-2);font-size:.88rem;transition:.25s;cursor:default}
+.chip:hover{background:var(--gold);color:var(--maroon-2);transform:translateY(-3px)}
+.inst-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:12px}
+.inst{background:rgba(255,255,255,.06);border-radius:14px;padding:16px 8px;text-align:center;font-size:.85rem;transition:.25s;border:1px solid transparent}
+.inst:hover{border-color:var(--gold);transform:translateY(-4px);background:rgba(232,176,74,.12)}
+.inst span{display:block;font-size:1.7rem;margin-bottom:4px}
+
+/* CLASSES */
+.classes{background:var(--cream)}
+.class-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:50px}
+.class-card{background:#fff;border-radius:var(--radius);padding:40px 34px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.class-card::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--gold),var(--saffron))}
+.class-card .tag{font-size:2.4rem}
+.class-card h3{color:var(--maroon);font-size:1.7rem;margin:8px 0 10px}
+.class-card p{color:var(--muted);margin-bottom:16px}
+.class-card ul{list-style:none;margin-bottom:26px;display:grid;gap:8px}
+.class-card li::before{content:"✓";color:var(--saffron);font-weight:700;margin-right:10px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;counter-reset:s}
+.step{text-align:center;padding:20px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--maroon);color:var(--gold-2);font-family:'Playfair Display',serif;font-weight:700;font-size:1.3rem;margin:0 auto 12px}
+.step h4{color:var(--maroon);margin-bottom:4px}
+.step p{font-size:.88rem;color:var(--muted)}
+
+/* CONTACT */
+.contact{background:linear-gradient(160deg,var(--maroon),var(--maroon-2));color:#fff}
+.contact .section-title{color:var(--gold-2)}.contact .section-sub{color:#e6d2b8}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;margin-top:50px;align-items:start}
+.info-item{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start}
+.info-item .i{width:50px;height:50px;flex:none;border-radius:14px;background:rgba(232,176,74,.15);border:1px solid rgba(232,176,74,.4);display:grid;place-items:center;font-size:1.3rem}
+.info-item b{display:block;color:var(--gold-2)}
+.info-item span{color:#e6d2b8;font-size:.92rem}
+form{background:#fff;color:var(--ink);padding:34px;border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:.82rem;font-weight:600;color:var(--maroon);margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid #e6d9c8;border-radius:12px;font-family:inherit;font-size:.93rem;background:#fffdf8;transition:.2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--saffron);box-shadow:0 0 0 4px rgba(255,138,61,.15)}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.form-note{font-size:.78rem;color:var(--muted);margin-top:12px;text-align:center}
+
+footer{background:#1c040b;color:#cdb89b;text-align:center;padding:34px 0;font-size:.88rem}
+footer b{color:var(--gold-2)}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.7rem;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:.25s}
+.wa-float:hover{transform:scale(1.1)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.reveal.show{opacity:1;transform:none}
+
+@media(max-width:900px){
+  section{padding:70px 0}
+  .hero-grid,.about-grid,.two-col,.class-grid,.contact-grid{grid-template-columns:1fr}
+  .hero{text-align:center}.hero p.lead{margin-inline:auto}.hero-cta{justify-content:center}
+  .rec-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .about-visual{max-width:360px;margin:auto}
+  .burger{display:block}
+  .nav ul{position:fixed;top:64px;left:0;right:0;background:rgba(45,7,17,.98);flex-direction:column;align-items:center;gap:0;max-height:0;overflow:hidden;transition:.35s}
+  .nav ul.open{max-height:420px;padding:10px 0 24px}
+  .nav ul li{padding:11px}
+  .nav .btn.desk{display:none}
+}
+@media(max-width:520px){
+  .rec-grid{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  form{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="container nav">
+    <a href="#home" class="logo"><span class="note">🎼</span> Paras Mani Choudhary</a>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#records">World Records</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-gold desk">Book a Class</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="badge">🏆 4 Times World Record Holder</div>
+      <h1>Paras Mani <em>Choudhary</em></h1>
+      <p class="lead">Musician, performer and teacher – a record-breaking journey across Sitar, Violin, Singing and Guitar. Learn classical, light classical, ghazal, bhajan, Bollywood and more – offline and online.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-gold">🎵 Join Music Classes</a>
+        <a href="#records" class="btn btn-ghost">See World Records</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="disc">
+        <div class="inner"><div class="big">4×</div><small>World Records</small></div>
+      </div>
+      <span class="float-note">♪</span><span class="float-note">♫</span><span class="float-note">♬</span>
+    </div>
+  </div>
+</section>
+
+<!-- RECORDS -->
+<section class="records" id="records">
+  <div class="container center">
+    <span class="eyebrow">Achievements</span>
+    <h2 class="section-title">Four World Records, Four Instruments</h2>
+    <p class="section-sub">Marathon performances that tested endurance, devotion and mastery over more than a decade.</p>
+    <div class="rec-grid">
+      <div class="rec reveal"><div class="ico">🎻</div><div class="num" data-count="94">0<small>hrs</small></div><h3>Sitar</h3><p>Non-stop sitar performance</p><span class="yr">2009</span></div>
+      <div class="rec reveal"><div class="ico">🎻</div><div class="num" data-count="50">0<small>hrs</small></div><h3>Violin</h3><p>Non-stop violin performance</p><span class="yr">2011</span></div>
+      <div class="rec reveal"><div class="ico">🎤</div><div class="num" data-count="144">0<small>hrs</small></div><h3>Singing</h3><p>Non-stop singing marathon</p><span class="yr">2013</span></div>
+      <div class="rec reveal"><div class="ico">🎸</div><div class="num" data-count="72">0<small>hrs</small></div><h3>Guitar</h3><p>Non-stop guitar performance</p><span class="yr">2015</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-visual reveal"><div class="emoji">🪕</div><div class="cap">Music is a lifelong sadhana</div></div>
+    <div class="reveal">
+      <span class="eyebrow">About the Artist</span>
+      <h2 class="section-title">A Journey of Devotion to Music</h2>
+      <p><b>Paras Mani Choudhary</b> is a celebrated musician and music teacher who has set four world records across four different musical disciplines – from a 94-hour sitar performance in 2009 to a 144-hour singing marathon in 2013.</p>
+      <p>Trained in deep classical and light classical traditions, he is equally at home with ghazal, bhajan, thumri and Bollywood, and plays more than a dozen instruments. Now he shares that experience with students, from complete beginners to advanced learners.</p>
+      <ul class="checks">
+        <li>World-record-holding performer in 4 disciplines</li>
+        <li>Vocal and 12+ instruments under one teacher</li>
+        <li>Personal attention, step-by-step teaching</li>
+        <li>Classes for kids, teenagers and adults</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section class="music" id="music">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">What You Can Learn</span>
+      <h2 class="section-title">Vocal &amp; Instrumental Training</h2>
+      <p class="section-sub">From the discipline of classical ragas to the joy of film songs.</p>
+    </div>
+    <div class="two-col">
+      <div class="panel reveal">
+        <h3>🎤 Vocal</h3>
+        <p>Voice training, breath control, riyaz and repertoire in many styles.</p>
+        <div class="chips">
+          <span class="chip">Deep Classical</span><span class="chip">Light Classical</span><span class="chip">Ghazal</span><span class="chip">Bhajan</span><span class="chip">Thumri</span><span class="chip">Bollywood</span><span class="chip">&amp; more…</span>
+        </div>
+      </div>
+      <div class="panel reveal">
+        <h3>🎼 Instrumental</h3>
+        <p>Learn the instrument you love, from first notes to stage performance.</p>
+        <div class="inst-grid">
+          <div class="inst"><span>🎹</span>Keyboard</div>
+          <div class="inst"><span>🎸</span>Guitar</div>
+          <div class="inst"><span>🎻</span>Violin</div>
+          <div class="inst"><span>🎶</span>Santoor</div>
+          <div class="inst"><span>🪕</span>Veena</div>
+          <div class="inst"><span>🪈</span>Flute</div>
+          <div class="inst"><span>🪕</span>Sitar</div>
+          <div class="inst"><span>🎹</span>Harmonium</div>
+          <div class="inst"><span>🥁</span>Tabla</div>
+          <div class="inst"><span>🎸</span>Ukulele</div>
+          <div class="inst"><span>🥁</span>Dholak</div>
+          <div class="inst"><span>🎸</span>Mandolin</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section class="classes" id="classes">
+  <div class="container center">
+    <span class="eyebrow">Learn With Me</span>
+    <h2 class="section-title">Offline &amp; Online Classes</h2>
+    <p class="section-sub">Choose the format that suits you – learn in person or from anywhere in the world.</p>
+    <div class="class-grid" style="text-align:left">
+      <div class="class-card reveal">
+        <div class="tag">🏫</div><h3>Offline Classes</h3>
+        <p>Face-to-face, hands-on guidance with instant correction of posture, fingering and voice.</p>
+        <ul><li>One-to-one or small batches</li><li>Practical instrument handling</li><li>Stage and performance preparation</li></ul>
+        <a href="#contact" class="btn btn-gold">Enquire Offline</a>
+      </div>
+      <div class="class-card reveal">
+        <div class="tag">💻</div><h3>Online Classes</h3>
+        <p>Live video lessons from the comfort of home – students from any city or country can join.</p>
+        <ul><li>Live one-to-one video sessions</li><li>Flexible timings</li><li>Practice guidance between classes</li></ul>
+        <a href="#contact" class="btn btn-gold">Enquire Online</a>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h4>Choose</h4><p>Pick vocal or an instrument</p></div>
+      <div class="step reveal"><h4>Enquire</h4><p>Send a message or WhatsApp</p></div>
+      <div class="step reveal"><h4>Demo</h4><p>Attend an introductory session</p></div>
+      <div class="step reveal"><h4>Learn</h4><p>Start your musical journey</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Get in Touch</span>
+      <h2 class="section-title">Start Your Musical Journey Today</h2>
+      <p class="section-sub">Fill in the form and your enquiry will open directly in WhatsApp.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info-item"><div class="i">📞</div><div><b>Phone / WhatsApp</b><span id="phoneShow">+91 XXXXX XXXXX</span></div></div>
+        <div class="info-item"><div class="i">✉️</div><div><b>Email</b><span id="mailShow">yourname@example.com</span></div></div>
+        <div class="info-item"><div class="i">📍</div><div><b>Offline Classes</b><span>Your city, state – add your address here</span></div></div>
+        <div class="info-item"><div class="i">🌐</div><div><b>Online Classes</b><span>Available worldwide via video call</span></div></div>
+      </div>
+      <form id="enqForm" class="reveal">
+        <div class="row">
+          <div><label for="name">Your Name</label><input id="name" required placeholder="Full name"></div>
+          <div><label for="phone">Phone</label><input id="phone" required placeholder="Mobile number"></div>
+        </div>
+        <div class="row">
+          <div><label for="learn">I want to learn</label>
+            <select id="learn">
+              <option>Vocal – Classical</option><option>Vocal – Light Classical</option><option>Ghazal</option><option>Bhajan</option><option>Thumri</option><option>Bollywood Singing</option>
+              <option>Keyboard</option><option>Guitar</option><option>Violin</option><option>Santoor</option><option>Veena</option><option>Flute</option><option>Sitar</option><option>Harmonium</option><option>Tabla</option><option>Ukulele</option><option>Dholak</option><option>Mandolin</option><option>Other</option>
+            </select></div>
+          <div><label for="mode">Class mode</label>
+            <select id="mode"><option>Offline</option><option>Online</option></select></div>
+        </div>
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="4" placeholder="Your experience level, preferred timings, etc."></textarea>
+        <button class="btn btn-gold" type="submit">Send on WhatsApp 💬</button>
+        <p class="form-note">Your message opens in WhatsApp so you can send it directly.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>🎵 <b>Paras Mani Choudhary</b> – 4× World Record Holder · Sitar · Violin · Singing · Guitar</p>
+    <p style="margin-top:6px">© <span id="yr"></span> All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+/* ===== EDIT THESE DETAILS ===== */
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";      // country code + number, no + or spaces (e.g. 919876543210)
+const DISPLAY_PHONE   = "+91 XXXXX XXXXX";
+const EMAIL           = "yourname@example.com";
+/* ================================ */
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('phoneShow').textContent = DISPLAY_PHONE;
+document.getElementById('mailShow').textContent = EMAIL;
+document.getElementById('waFloat').href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Hello, I would like to know about music classes.");
+
+// header + menu
+const header = document.querySelector('header'), menu = document.getElementById('menu');
+addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 40));
+document.getElementById('burger').onclick = () => menu.classList.toggle('open');
+menu.querySelectorAll('a').forEach(a => a.onclick = () => menu.classList.remove('open'));
+
+// reveal + count-up
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('show');
+  const n = e.target.querySelector('[data-count]');
+  if (n && !n.dataset.done) {
+    n.dataset.done = 1;
+    const end = +n.dataset.count, unit = n.querySelector('small');
+    let t0 = null;
+    const step = ts => {
+      t0 = t0 || ts;
+      const p = Math.min((ts - t0) / 1400, 1);
+      n.firstChild.nodeValue = Math.floor(end * p);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  io.unobserve(e.target);
+}), { threshold: .2 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// enquiry form -> WhatsApp
+document.getElementById('enqForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const text = `Hello Paras Sir,\nName: ${v('name')}\nPhone: ${v('phone')}\nWant to learn: ${v('learn')}\nMode: ${v('mode')}\nMessage: ${v('msg') || '-'}`;
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+});
+</script>
+</body>
+</html>
